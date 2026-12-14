@@ -1,6 +1,6 @@
 <!-- 🔥 Animated Typing Introduction -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Hi+👋,+I'm+Piyush+Kumar;Backend Developer;AI+%26+RAG+Pipeline+Architect;600%2B+LeetCode+Problems+Solved+⚡;BTech+CSE+@+Lovely+Professional+University" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Hi+👋,+I'm+Piyush+Kumar;Backend+Developer;AI+%26+RAG+Pipeline+Architect;600%2B+LeetCode+Problems+Solved+⚡;BTech+CSE+@+Lovely+Professional+University" alt="Typing SVG" />
 </p>
 
 <!-- 🏡 Coding From Home Picture At Top -->
