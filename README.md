@@ -1,6 +1,6 @@
 <!-- 🔥 Animated Typing Introduction -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Hi+👋,+I'm+Piyush+Kumar;Backend+%26+Distributed+Systems;AI+%26+RAG+Pipeline+Architect;600%2B+LeetCode+Problems+Solved+⚡;BTech+CSE+@+Lovely+Professional+University" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Hi+👋,+I'm+Piyush+Kumar;Backend;AI+%26+RAG+Pipeline+Architect;600%2B+LeetCode+Problems+Solved+⚡;BTech+CSE+@+Lovely+Professional+University" alt="Typing SVG" />
 </p>
 
 <!-- 🏡 Coding From Home Picture At Top -->
@@ -43,7 +43,7 @@
   <tr>
     <td width="60%" valign="top">
       <p>
-        Hey there! I'm <strong>Piyush Kumar</strong>, a Computer Science undergraduate at <strong>Lovely Professional University</strong> (2023–2027) with a strong foundation in backend architecture, distributed systems, and real-world full-stack development.
+        Hey there! I'm <strong>Piyush Kumar</strong>, a Computer Science undergraduate at <strong>Lovely Professional University</strong> (2023–2027) with a strong foundation in backend architecture and real-world full-stack development.
       </p>
       <ul>
         <li>🎓 <strong>Education:</strong> BTech in CSE, Lovely Professional University (<strong>CGPA: 8.13</strong>)</li>
